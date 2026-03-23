@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>megli株式会社</title>
+  <meta name="description" content="AI × IP。「好き」の先へ。AIを活用したIPの開発・プロデュース、コンサルティングを行うmegli株式会社の公式サイト。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://megli.jp/" />
+  <meta property="og:title" content="megli株式会社" />
+  <meta property="og:description" content="AI × IP。「好き」の先へ。AIを活用したIPの開発・プロデュース、コンサルティングを行うmegli株式会社の公式サイト。" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="megli株式会社" />
+  <meta name="twitter:description" content="AI × IP。「好き」の先へ。AIを活用したIPの開発・プロデュース、コンサルティングを行うmegli株式会社の公式サイト。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'megli-mint': '#7ecec1',
+            'megli-blue': '#6aabe0',
+            'megli-dark': '#1a1a2e',
+            'megli-gray': '#6b7280',
+            'megli-light': '#f8fafb',
+          },
+          fontFamily: {
+            sans: ['Space Grotesk', 'Noto Sans JP', 'Noto Sans SC', 'Noto Sans KR', 'sans-serif'],
+            jp: ['Noto Sans JP', 'sans-serif'],
+            sc: ['Noto Sans SC', 'sans-serif'],
+            kr: ['Noto Sans KR', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .megli-gradient-text {
+      background: linear-gradient(135deg, #7ecec1 0%, #6aabe0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .megli-gradient-bg {
+      background: linear-gradient(135deg, #7ecec1 0%, #6aabe0 100%);
+    }
+    .megli-gradient-border {
+      border-image: linear-gradient(135deg, #7ecec1 0%, #6aabe0 100%) 1;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Space Grotesk', 'Noto Sans JP', sans-serif; }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .lang-btn { opacity: 0.4; transition: opacity 0.2s; }
+    .lang-btn.active { opacity: 1; }
+  </style>
+</head>
+<body class="bg-white text-megli-dark antialiased">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 bg-white/80 backdrop-blur-md z-50 border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <img src="assets/logo.png" alt="megli" class="h-8" />
+      </a>
+      <div class="flex items-center gap-6">
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-megli-gray">
+          <a href="#about" class="hover:text-megli-dark transition-colors" data-nav="about">
+            <span class="lang-content active" data-lang="ja">私たちについて</span>
+            <span class="lang-content" data-lang="en">About</span>
+            <span class="lang-content" data-lang="zh">关于</span>
+            <span class="lang-content" data-lang="ko">소개</span>
+          </a>
+          <a href="#services" class="hover:text-megli-dark transition-colors" data-nav="services">
+            <span class="lang-content active" data-lang="ja">事業内容</span>
+            <span class="lang-content" data-lang="en">Services</span>
+            <span class="lang-content" data-lang="zh">服务</span>
+            <span class="lang-content" data-lang="ko">서비스</span>
+          </a>
+          <a href="#contact" class="hover:text-megli-dark transition-colors" data-nav="contact">
+            <span class="lang-content active" data-lang="ja">お問い合わせ</span>
+            <span class="lang-content" data-lang="en">Contact</span>
+            <span class="lang-content" data-lang="zh">联系</span>
+            <span class="lang-content" data-lang="ko">문의</span>
+          </a>
+        </nav>
+        <!-- Language Switcher -->
+        <div class="flex items-center gap-1 text-xs text-megli-gray border-l border-gray-200 pl-4">
+          <button class="lang-btn active px-1.5 py-0.5 rounded hover:bg-gray-50" data-switch-lang="ja">JP</button>
+          <button class="lang-btn px-1.5 py-0.5 rounded hover:bg-gray-50" data-switch-lang="en">EN</button>
+          <button class="lang-btn px-1.5 py-0.5 rounded hover:bg-gray-50" data-switch-lang="zh">CN</button>
+          <button class="lang-btn px-1.5 py-0.5 rounded hover:bg-gray-50" data-switch-lang="ko">KR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center justify-center pt-16">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <div class="fade-in">
+        <p class="text-sm tracking-[0.3em] text-megli-gray mb-6 uppercase">AI × IP</p>
+        <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-8">
+          <span class="lang-content active" data-lang="ja">
+            <span class="megli-gradient-text">「好き」の先へ。</span>
+          </span>
+          <span class="lang-content" data-lang="en">
+            <span class="megli-gradient-text">Beyond What You Love.</span>
+          </span>
+          <span class="lang-content" data-lang="zh">
+            <span class="megli-gradient-text">超越「喜欢」，迈向未来。</span>
+          </span>
+          <span class="lang-content" data-lang="ko">
+            <span class="megli-gradient-text">「좋아함」 그 너머로。</span>
+          </span>
+        </h1>
+        <p class="text-lg md:text-xl text-megli-gray font-light max-w-2xl mx-auto">
+          <span class="lang-content active" data-lang="ja">AIが「好き」をかたちにする、IP創造カンパニー</span>
+          <span class="lang-content" data-lang="en">An IP creation company where AI brings your passion to life</span>
+          <span class="lang-content" data-lang="zh">用AI将「喜欢」化为现实的IP创造公司</span>
+          <span class="lang-content" data-lang="ko">AI가 「좋아함」을 형태로 만드는 IP 창조 컴퍼니</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 md:py-32 bg-megli-light">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="fade-in">
+        <p class="text-sm tracking-[0.3em] text-megli-gray mb-4 uppercase">
+          <span class="lang-content active" data-lang="ja">私たちについて</span>
+          <span class="lang-content" data-lang="en">About</span>
+          <span class="lang-content" data-lang="zh">关于我们</span>
+          <span class="lang-content" data-lang="ko">회사 소개</span>
+        </p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          <span class="lang-content active" data-lang="ja">About <span class="megli-gradient-text">megli</span></span>
+          <span class="lang-content" data-lang="en">About <span class="megli-gradient-text">megli</span></span>
+          <span class="lang-content" data-lang="zh">关于 <span class="megli-gradient-text">megli</span></span>
+          <span class="lang-content" data-lang="ko">About <span class="megli-gradient-text">megli</span></span>
+        </h2>
+      </div>
+      <div class="fade-in mt-8">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-1 h-8 megli-gradient-bg rounded-full"></div>
+          <h3 class="text-lg font-semibold text-megli-gray">
+            <span class="lang-content active" data-lang="ja">ミッション</span>
+            <span class="lang-content" data-lang="en">Mission</span>
+            <span class="lang-content" data-lang="zh">使命</span>
+            <span class="lang-content" data-lang="ko">미션</span>
+          </h3>
+        </div>
+        <p class="text-base md:text-lg leading-relaxed text-megli-gray max-w-3xl">
+          <span class="lang-content active" data-lang="ja">megliは、AIテクノロジーとIP（知的財産）の力を掛け合わせ、世界中の人々の「好き」を起点に、まだ見ぬ物語やキャラクター、体験を創造します。テクノロジーとクリエイティビティの境界を超え、人類の想像力を拡張することが私たちの使命です。</span>
+          <span class="lang-content" data-lang="en">megli combines the power of AI technology and IP (Intellectual Property) to create stories, characters, and experiences that have never been seen before — all starting from what people love. Our mission is to transcend the boundaries between technology and creativity, expanding the imagination of humanity.</span>
+          <span class="lang-content" data-lang="zh">megli将AI技术与IP（知识产权）的力量相结合，以全世界人们的「喜欢」为起点，创造前所未见的故事、角色和体验。超越技术与创意的边界，拓展人类的想象力，这是我们的使命。</span>
+          <span class="lang-content" data-lang="ko">megli는 AI 기술과 IP(지식재산)의 힘을 결합하여, 전 세계 사람들의 「좋아함」을 시작으로 아직 보지 못한 이야기, 캐릭터, 경험을 창조합니다. 기술과 창의성의 경계를 넘어 인류의 상상력을 확장하는 것이 우리의 사명입니다.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-24 md:py-32">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="fade-in">
+        <p class="text-sm tracking-[0.3em] text-megli-gray mb-4 uppercase">
+          <span class="lang-content active" data-lang="ja">事業内容</span>
+          <span class="lang-content" data-lang="en">Our Services</span>
+          <span class="lang-content" data-lang="zh">业务内容</span>
+          <span class="lang-content" data-lang="ko">사업 내용</span>
+        </p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-12">
+          <span class="lang-content active" data-lang="ja"><span class="megli-gradient-text">事業内容</span></span>
+          <span class="lang-content" data-lang="en"><span class="megli-gradient-text">Services</span></span>
+          <span class="lang-content" data-lang="zh"><span class="megli-gradient-text">服务</span></span>
+          <span class="lang-content" data-lang="ko"><span class="megli-gradient-text">서비스</span></span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Service 1 -->
+        <div class="fade-in group">
+          <div class="rounded-2xl border border-gray-100 p-8 h-full hover:border-megli-mint/40 transition-colors">
+            <div class="w-12 h-12 megli-gradient-bg rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-4">
+              <span class="lang-content active" data-lang="ja">AIを活用したIPの開発・プロデュース</span>
+              <span class="lang-content" data-lang="en">AI-Powered IP Development & Production</span>
+              <span class="lang-content" data-lang="zh">利用AI的IP开发与制作</span>
+              <span class="lang-content" data-lang="ko">AI를 활용한 IP 개발 및 프로듀스</span>
+            </h3>
+            <p class="text-megli-gray leading-relaxed">
+              <span class="lang-content active" data-lang="ja">最先端のAI技術を駆使し、キャラクター、ストーリー、世界観を含む新しいIPを企画・開発・プロデュースします。個人クリエイターから大手企業まで、「好き」を世界に届けるIPを共に創ります。</span>
+              <span class="lang-content" data-lang="en">We leverage cutting-edge AI technology to plan, develop, and produce new IPs encompassing characters, stories, and world-building. From individual creators to major enterprises, we co-create IPs that bring what you love to the world.</span>
+              <span class="lang-content" data-lang="zh">运用最先进的AI技术，策划、开发和制作包含角色、故事和世界观的全新IP。从个人创作者到大型企业，我们共同创造将「喜欢」传递至世界的IP。</span>
+              <span class="lang-content" data-lang="ko">최첨단 AI 기술을 활용하여 캐릭터, 스토리, 세계관을 포함한 새로운 IP를 기획·개발·프로듀스합니다. 개인 크리에이터부터 대기업까지, 「좋아함」을 세계에 전하는 IP를 함께 만듭니다.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="fade-in group">
+          <div class="rounded-2xl border border-gray-100 p-8 h-full hover:border-megli-mint/40 transition-colors">
+            <div class="w-12 h-12 megli-gradient-bg rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-4">
+              <span class="lang-content active" data-lang="ja">AIを活用したIP開発のコンサル・受託</span>
+              <span class="lang-content" data-lang="en">AI-Powered IP Development Consulting</span>
+              <span class="lang-content" data-lang="zh">利用AI的IP开发咨询与委托</span>
+              <span class="lang-content" data-lang="ko">AI를 활용한 IP 개발 컨설팅 및 수탁</span>
+            </h3>
+            <p class="text-megli-gray leading-relaxed">
+              <span class="lang-content active" data-lang="ja">AI技術を活用したIP開発の戦略立案から実行支援まで、包括的なコンサルティングサービスを提供します。お客様のビジョンを、AIの力で最大限に引き出します。</span>
+              <span class="lang-content" data-lang="en">We provide comprehensive consulting services from strategic planning to execution support for AI-powered IP development. We maximize your vision with the power of AI.</span>
+              <span class="lang-content" data-lang="zh">从利用AI技术的IP开发战略规划到执行支持，提供全面的咨询服务。以AI的力量最大限度地实现客户的愿景。</span>
+              <span class="lang-content" data-lang="ko">AI 기술을 활용한 IP 개발의 전략 수립부터 실행 지원까지, 포괄적인 컨설팅 서비스를 제공합니다. 고객의 비전을 AI의 힘으로 최대한 이끌어냅니다.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 md:py-32 bg-megli-light">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <div class="fade-in">
+        <p class="text-sm tracking-[0.3em] text-megli-gray mb-4 uppercase">
+          <span class="lang-content active" data-lang="ja">お問い合わせ</span>
+          <span class="lang-content" data-lang="en">Contact</span>
+          <span class="lang-content" data-lang="zh">联系我们</span>
+          <span class="lang-content" data-lang="ko">문의하기</span>
+        </p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">
+          <span class="lang-content active" data-lang="ja"><span class="megli-gradient-text">お問い合わせ</span></span>
+          <span class="lang-content" data-lang="en"><span class="megli-gradient-text">Contact</span></span>
+          <span class="lang-content" data-lang="zh"><span class="megli-gradient-text">联系</span></span>
+          <span class="lang-content" data-lang="ko"><span class="megli-gradient-text">문의</span></span>
+        </h2>
+        <a href="mailto:contact@megli.co.jp"
+           class="inline-flex items-center gap-2 megli-gradient-bg text-white font-semibold px-8 py-4 rounded-full hover:opacity-90 transition-opacity mt-4">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+          </svg>
+          <span class="lang-content active" data-lang="ja">メールで問い合わせる</span>
+          <span class="lang-content" data-lang="en">Send us an email</span>
+          <span class="lang-content" data-lang="zh">发送邮件咨询</span>
+          <span class="lang-content" data-lang="ko">이메일로 문의하기</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p class="text-sm text-megli-gray">© 2025 megli Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Language switcher
+    document.querySelectorAll('[data-switch-lang]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.switchLang;
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.dataset.lang === lang);
+        });
+        document.querySelectorAll('.lang-btn').forEach(b => {
+          b.classList.toggle('active', b.dataset.switchLang === lang);
+        });
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang === 'ko' ? 'ko' : lang === 'en' ? 'en' : 'ja';
+      });
+    });
+
+    // Scroll fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
